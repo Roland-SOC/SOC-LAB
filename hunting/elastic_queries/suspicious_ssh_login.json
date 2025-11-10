@@ -1,0 +1,10 @@
+{
+"query": {
+"bool": {
+"must": [
+{ "match": { "event.module": "ssh" } },
+{ "range": { "@timestamp": { "gte": "now-1d" } } }
+]
+}
+}
+}
