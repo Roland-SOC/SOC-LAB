@@ -2,12 +2,12 @@
 set -e
 
 # init_soclab.sh
-# Script de création de la structure initiale SOC-lab pour l'utilisateur GitHub Roland-Soc
+# Script de création de la structure initiale SOC-lab pour l'utilisateur GitHub Roland-SOC
 
-AUTHOR="Roland-Soc"
+AUTHOR="Roland-SOC"
 EMAIL="ton.email@example.com" # -> modifie si tu veux
 REPO_REMOTE_SSH="git@github.com:Roland-Soc/SOC-lab.git"
-REPO_REMOTE_HTTPS="https://github.com/Roland-Soc/SOC-lab.git"
+REPO_REMOTE_HTTPS="https://github.com/Roland-SOC/SOC-lab.git"
 
 echo "[*] Création de la structure SOC-lab ..."
 mkdir -p docs diagrams configs/suricata configs/filebeat configs/wazuh playbooks hunting/elastic_queries hunting/sigma_rules dashboards/kibana dashboards/screenshots tryhackme reports automation tools parsers
@@ -62,7 +62,7 @@ Laboratoire personnel pour pratiquer la défense (Suricata, Wazuh, ELK) et centr
 - tryhackme/: writeups et notes
 
 ## Auteur
-Roland-Soc - Contact: ${rolandhouga@gmail.com}
+Roland-SOC - Contact: ${rolandhouga4@gmail.com}
 EOF
 
 echo "[*] Création SECURITY.md & CONTRIBUTING.md ..."
