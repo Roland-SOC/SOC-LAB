@@ -1,15 +1,3 @@
-# OS / Editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Keys / Secrets
-*.key
-*.pem
-secrets.yml
-.env
-
-# Logs / runtime
+# ignore
 *.log
-/var/log/
+.env
