@@ -1,6 +1,9 @@
 #!/bin/bash
-# Usage: ./isolate_host.sh <IP>
-IP="$1"
-[ -z "$IP" ] && { echo "Usage: $0 <IP>"; exit 1; }
-sudo iptables -I INPUT -s "$IP" -j DROP
-echo "Host $IP isolated."
+# Usage: ./automation/isolate_host.sh <IP>
+IP="\$1"
+if [ -z "\$IP" ]; then
+echo "Usage: \$0 <IP>"
+exit 1
+fi
+sudo iptables -I INPUT -s "\$IP" -j DROP
+echo "Host \$IP isolated (iptables)."
